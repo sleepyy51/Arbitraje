@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Arbitraje.MainPage"
+             BackgroundColor="#0A0A0D">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,20"
+            Spacing="30">
+
+            <Label Text="Marcador"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="White" />
+
+            <Frame BackgroundColor="#1A1A1A"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="15" HorizontalOptions="Center">
+
+                    <Label
+                        Text="Equipo 1"
+                        FontSize="24"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        TextColor="White"/>
+
+                    <Label
+                        x:Name="lblTeamOne"
+                        Text="0"
+                        FontSize="60"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        TextColor="White"/>
+
+                    <HorizontalStackLayout Spacing="20">
+
+                        <Button
+                            Text="+"
+                            FontSize="28"
+                            WidthRequest="70"
+                            HeightRequest="70"
+                            CornerRadius="35"
+                            BackgroundColor="#4CAF50"
+                            TextColor="White"
+                            Clicked="OnGolTeamOne"/>
+
+                        <Button
+                            Text="-"
+                            FontSize="28"
+                            WidthRequest="70"
+                            HeightRequest="70"
+                            CornerRadius="35"
+                            BackgroundColor="#F44336"
+                            TextColor="White"
+                            Clicked="OnUndoTeamOne"/>
+
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Equipo 2 -->
+            <Frame BackgroundColor="#1A1A1A"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="15" HorizontalOptions="Center">
+
+                    <Label
+                        Text="Equipo 2"
+                        FontSize="24"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        TextColor="White"/>
+
+                    <Label
+                        x:Name="lblTeamTwo"
+                        Text="0"
+                        FontSize="60"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        TextColor="White"/>
+
+                    <HorizontalStackLayout Spacing="20">
+
+                        <Button
+                            Text="+"
+                            FontSize="28"
+                            WidthRequest="70"
+                            HeightRequest="70"
+                            CornerRadius="35"
+                            BackgroundColor="#4CAF50"
+                            TextColor="White"
+                            Clicked="OnGolTeamTwo"/>
+
+                        <Button
+                            Text="-"
+                            FontSize="28"
+                            WidthRequest="70"
+                            HeightRequest="70"
+                            CornerRadius="35"
+                            BackgroundColor="#F44336"
+                            TextColor="White"
+                            Clicked="OnUndoTeamTwo"/>
+
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <Button
+                Text="Reiniciar marcador"
+                Clicked="OnReset"
+                BackgroundColor="#BB86FC"
+                TextColor="White"
+                FontSize="20"
+                HeightRequest="55"
+                CornerRadius="12"
+                />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
